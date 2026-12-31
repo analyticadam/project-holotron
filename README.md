@@ -1,54 +1,38 @@
-
 # 🌌 Project Holotron
 
-> The Earth Intelligence Database
+> Explore the Earth through the Jedi Archives.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
-![License](https://img.shields.io/badge/Project-Educational-blue)
+![API](https://img.shields.io/badge/API-Connected-success)
+![Status](https://img.shields.io/badge/Status-Functional-success)
 
 ## 🚀 Overview
 
-Project Holotron is a Star Wars-inspired Python command-line application designed to explore and analyze real-world country data using a public API.
+Project Holotron is a Star Wars-inspired Python command-line application that allows users to search for countries using the Countries API and view information such as their capital, region, population and area.
 
-This project is being developed as part of my preparation for the Code the Dream Python for Data Analysis program. My goal is to strengthen my Python programming skills while building a fun, practical application.
+This project was developed as part of the Code the Dream Python for Data Analysis pre-work assignment.
+
+## ✨ Features
+
+- Real-time API requests
+- Case-insensitive country search
+- Formatted country intelligence records
+- Population and area number formatting
+- Empty input validation
+- Missing country and field handling
+- Network error handling
+- Reusable functions
+- Star Wars-inspired terminal experience
 
 ## 🛠️ Technologies
 
 - Python
-- Visual Studio Code
+- Requests
+- Countries.dev API
 - Git and GitHub
-- Countries.dev API (planned)
-- Requests library (planned)
+- Visual Studio Code
 
-## 📡 Planned Features
-
-- Search for countries by name
-- Display country statistics
-- Filter countries by geographical region
-- Compare country information
-- Retrieve real-world data from a public API
-- Handle invalid input and API errors
-
-## 📚 Learning Progress
-
-- [x] Python environment setup
-- [x] Variables and data types
-- [x] F-strings
-- [x] User input
-- [x] Conditional statements
-- [x] Dictionaries
-- [x] Lists
-- [x] Lists of dictionaries
-- [x] For loops
-- [x] Git and GitHub
-- [ ] Searching and filtering
-- [ ] Custom functions
-- [ ] API integration
-- [ ] Error handling
-- [ ] Final testing
-
-## 💻 Running the Project
+## 💻 Installation
 
 Clone the repository:
 
@@ -57,19 +41,75 @@ git clone https://github.com/analyticadam/project-holotron.git
 cd project-holotron
 ```
 
-Run the current application:
+### macOS
 
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
 python main.py
 ```
 
-Run the Python practice exercises:
+### Windows (PowerShell)
 
-```bash
-python practice.py
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python main.py
 ```
 
-On macOS, you may need to use `python3` instead.
+## 📡 Example Output
+
+```text
+Welcome to Project Holocron!
+Enter your Jedi name: Adam
+Jedi Archivist: Adam
+Clearance Level: 1
+
+Enter a country to search: Japan
+Searching archives for Japan...
+Archive Online: True
+Successfully loaded 250 archived records.
+
+===== EARTH INTELLIGENCE RECORD =====
+Country: Japan
+Capital: Tokyo
+Region: Asia
+Population: 125,836,021
+Area: 377,930 km²
+=====================================
+
+May the Force be with you!
+```
+
+## 📂 Project Structure
+
+| File             | Purpose                                     |
+| ---------------- | ------------------------------------------- |
+| main.py          | Main application                            |
+| requirements.txt | Python dependencies                         |
+| project-notes.md | API investigation and project planning      |
+| practice.py      | Python learning exercises                   |
+| api_test.py      | API integration experiments                 |
+| .gitignore       | Excludes local environment and system files |
+
+## 🧠 What I Learned
+
+- Variables and data types
+- Lists and dictionaries
+- Loops and conditionals
+- Functions, parameters and return values
+- HTTP requests and JSON processing
+- Exception handling
+- Virtual environments
+- Version control with Git and GitHub
+
+## 🌎 Data Source
+
+Countries API: https://countries.dev/countries
+
+Country statistics reflect the API's dataset and may not represent the latest estimates.
 
 ## 👨‍💻 Author
 
@@ -77,10 +117,6 @@ Adam Farley
 
 Technology enthusiast, lifelong learner, and aspiring Python Jedi.
 
-## ⚠️ Project Status
-
-This project is currently under active development. The existing code uses practice data while I build the foundational skills needed for live API integration.
-
 ---
 
-*May the Force be with you.*
+_May the Force be with you._
